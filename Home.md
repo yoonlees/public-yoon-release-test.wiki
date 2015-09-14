@@ -1,3 +1,3 @@
 Welcome to the public-yoon-release-test wiki!
 
-[README](yoon-release-test/blob/master/README.md)
+[README](https://github.com/yoonlees/yoon-release-test/blob/master/README.md)
